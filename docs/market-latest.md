@@ -1,38 +1,38 @@
-# Marchés — instantané du 2026-12-15 16:27 (heure de Paris)
+# Marchés — instantané du 2026-12-16 02:05 (heure de Paris)
 
 | Clé | Nom | Date | Clôture | Devise | Var. jour | En € | Perf 1 m | RSI 14 |
 |---|---|---|---:|---|---:|---:|---:|---:|
-| VINCI | VINCI | 2026-12-15 ⏳ en séance | 118,50 | EUR | -0,75 % | 118,50 | 2,60 % | 60,5 |
-| ASML | ASML | 2026-12-15 ⏳ en séance | 1 193,80 | EUR | -1,71 % | 1 193,80 | -10,83 % | 42,3 |
-| SAP | SAP | 2026-12-15 ⏳ en séance | 182,86 | EUR | -0,63 % | 182,86 | -14,33 % | 37,4 |
-| LDC | LDC | 2026-12-15 ⏳ en séance | 102,60 | EUR | -1,54 % | 102,60 | -5,00 % | 42,3 |
-| MSFT | Microsoft | 2026-12-15 ⏳ en séance | 430,51 | USD | 0,54 % | 400,47 | -17,82 % | 30,3 |
-| META | Meta Platforms | 2026-12-15 ⏳ en séance | 668,07 | USD | 1,35 % | 621,44 | 4,11 % | 56,4 |
-| GOOG | Alphabet | 2026-12-15 ⏳ en séance | 262,74 | USD | -0,11 % | 244,40 | -10,18 % | 34,9 |
-| NVDA | Nvidia | 2026-12-15 ⏳ en séance | 120,96 | USD | -2,15 % | 112,52 | -25,72 % | 30,1 |
-| NOVO | Novo Nordisk | 2026-12-15 ⏳ en séance | 273,70 | DKK | -1,86 % | 36,61 | -1,71 % | 45,3 |
-| EUNL | iShares Core MSCI World | 2026-12-15 ⏳ en séance | 124,46 | EUR | -1,44 % | 124,46 | -4,58 % | 39,6 |
-| SXR8 | iShares Core S&P 500 (cap.) | 2026-12-15 ⏳ en séance | 700,50 | EUR | -1,52 % | 700,50 | -4,93 % | 39,2 |
-| IUSA | iShares Core S&P 500 (dist.) | 2026-12-15 ⏳ en séance | 64,76 | EUR | -1,28 % | 64,76 | -4,74 % | 39,8 |
-| EXW1 | iShares Core Euro Stoxx 50 (dist.) | 2026-12-15 ⏳ en séance | 60,69 | EUR | -1,22 % | 60,69 | -5,80 % | 40,0 |
-| EUN2 | iShares Core Euro Stoxx 50 (cap.) | 2026-12-15 ⏳ en séance | 61,40 | EUR | -0,94 % | 61,40 | -5,90 % | 40,6 |
-| PAEEM | Amundi PEA Émergents | 2026-12-15 ⏳ en séance | 32,30 | EUR | -2,24 % | 32,30 | -5,22 % | 42,4 |
-| CAC40 | CAC 40 | 2026-12-15 ⏳ en séance | 8 120,42 | EUR | -1,16 % | — | -2,97 % | 44,9 |
-| EUROSTOXX50 | Euro Stoxx 50 | 2026-12-15 ⏳ en séance | 6 008,83 |  | -1,09 % | — | -5,92 % | 40,2 |
-| DAX | DAX | 2026-12-15 ⏳ en séance | 25 113,26 | EUR | -0,97 % | — | -6,12 % | 41,6 |
-| SP500 | S&P 500 | 2026-12-15 ⏳ en séance | 6 964,05 | USD | -0,29 % | — | -7,90 % | 33,3 |
-| NASDAQ | Nasdaq Composite | 2026-12-15 ⏳ en séance | 23 344,29 | USD | 0,15 % | — | -7,13 % | 39,4 |
-| MSCI_WORLD_USD | MSCI World (ETF URTH, USD) | 2026-12-15 ⏳ en séance | 188,41 | USD | -0,82 % | — | -7,90 % | 32,1 |
-| VIX | VIX | 2026-12-15 ⏳ en séance | 25,23 | USD | 2,52 % | — | 30,73 % | 54,2 |
-| SP500_FUT | Future S&P 500 | 2026-12-15 ⏳ en séance | 7 024,25 | USD | 0,46 % | — | -7,37 % | 35,4 |
-| NASDAQ_FUT | Future Nasdaq 100 | 2026-12-15 ⏳ en séance | 26 226,50 | USD | 0,92 % | — | -6,45 % | 42,5 |
-| US10Y | Taux US 10 ans (%) | 2026-12-15 ⏳ en séance | 4,85 | USD | -0,16 % | — | -5,88 % | 37,9 |
-| EURUSD | EUR/USD | 2026-12-15 ⏳ en séance | 1,07 | USD | -0,32 % | — | -2,71 % | 29,1 |
-| EURDKK | EUR/DKK | 2026-12-15 ⏳ en séance | 7,48 | DKK | 0,02 % | — | 0,01 % | 68,6 |
-| EURGBP | EUR/GBP | 2026-12-15 ⏳ en séance | 0,84 | GBP | 0,29 % | — | 0,28 % | 54,6 |
-| BRENT | Pétrole Brent ($) | 2026-12-15 ⏳ en séance | 82,24 | USD | -3,00 % | — | -14,19 % | 27,9 |
-| OR | Or ($/once) | 2026-12-15 ⏳ en séance | 3 715,30 | USD | 0,70 % | — | -4,40 % | 43,6 |
-| BLE | Blé CBOT (cents/boisseau) | 2026-12-15 ⏳ en séance | 558,75 | USX | 5,67 % | — | -5,82 % | 44,4 |
-| MAIS | Maïs CBOT (cents/boisseau) | 2026-12-15 ⏳ en séance | 443,00 | USX | 4,17 % | — | -0,56 % | 50,0 |
-| BTC | Bitcoin (€) | 2026-12-15 ⏳ en séance | 41 787,80 | EUR | -1,76 % | — | -29,46 % | 29,3 |
-| ETH | Ethereum (€) | 2026-12-15 ⏳ en séance | 1 287,13 | EUR | -0,05 % | — | -22,69 % | 32,1 |
+| VINCI | VINCI | 2026-12-14 | 119,40 | EUR | 0,59 % | 119,40 | 3,38 % | 64,7 |
+| ASML | ASML | 2026-12-14 | 1 214,60 | EUR | -0,02 % | 1 214,60 | -9,28 % | 44,5 |
+| SAP | SAP | 2026-12-14 | 184,02 | EUR | 0,49 % | 184,02 | -13,79 % | 38,5 |
+| LDC | LDC | 2026-12-14 | 104,20 | EUR | -0,19 % | 104,20 | -3,52 % | 48,2 |
+| MSFT | Microsoft | 2026-12-14 | 428,19 | USD | -2,66 % | 397,75 | -18,27 % | 29,1 |
+| META | Meta Platforms | 2026-12-14 | 659,14 | USD | -4,10 % | 612,28 | 2,72 % | 54,5 |
+| GOOG | Alphabet | 2026-12-14 | 263,04 | USD | -0,66 % | 244,34 | -10,08 % | 35,1 |
+| NVDA | Nvidia | 2026-12-14 | 123,62 | USD | -3,07 % | 114,83 | -24,09 % | 31,1 |
+| NOVO | Novo Nordisk | 2026-12-14 | 278,90 | DKK | -2,67 % | 37,31 | 0,16 % | 50,8 |
+| EUNL | iShares Core MSCI World | 2026-12-14 | 126,28 | EUR | -0,28 % | 126,28 | -3,19 % | 44,4 |
+| SXR8 | iShares Core S&P 500 (cap.) | 2026-12-14 | 711,34 | EUR | -0,32 % | 711,34 | -3,46 % | 43,8 |
+| IUSA | iShares Core S&P 500 (dist.) | 2026-12-14 | 65,60 | EUR | -6,92 % | 65,60 | -3,50 % | 41,9 |
+| EXW1 | iShares Core Euro Stoxx 50 (dist.) | 2026-12-14 | 61,44 | EUR | -0,05 % | 61,44 | -4,64 % | 44,5 |
+| EUN2 | iShares Core Euro Stoxx 50 (cap.) | 2026-12-14 | 61,98 | EUR | 0,00 % | 61,98 | -5,01 % | 44,1 |
+| PAEEM | Amundi PEA Émergents | 2026-12-14 | 33,04 | EUR | -0,53 % | 33,04 | -3,05 % | 46,6 |
+| CAC40 | CAC 40 | 2026-12-14 | 8 216,08 | EUR | -0,17 % | — | -1,83 % | 50,9 |
+| EUROSTOXX50 | Euro Stoxx 50 | 2026-12-14 | 6 075,15 |  | -0,00 % | — | -4,88 % | 44,2 |
+| DAX | DAX | 2026-12-14 | 25 358,32 | EUR | 0,17 % | — | -5,20 % | 45,1 |
+| SP500 | S&P 500 | 2026-12-15 | 6 893,46 | USD | -1,30 % | — | -8,84 % | 31,1 |
+| NASDAQ | Nasdaq Composite | 2026-12-15 | 23 106,43 | USD | -0,87 % | — | -8,08 % | 37,4 |
+| MSCI_WORLD_USD | MSCI World (ETF URTH, USD) | 2026-12-14 | 189,96 | USD | -1,14 % | — | -7,14 % | 34,1 |
+| VIX | VIX | 2026-12-15 | 25,40 | USD | 3,21 % | — | 31,61 % | 54,4 |
+| SP500_FUT | Future S&P 500 | 2026-12-15 | 6 947,75 | USD | -0,63 % | — | -8,38 % | 31,9 |
+| NASDAQ_FUT | Future Nasdaq 100 | 2026-12-15 | 25 954,00 | USD | -0,13 % | — | -7,42 % | 40,0 |
+| US10Y | Taux US 10 ans (%) | 2026-12-15 | 4,84 | USD | -0,41 % | — | -6,11 % | 37,1 |
+| EURUSD | EUR/USD | 2026-12-16 ⏳ en séance | 1,08 | USD | 0,21 % | — | -2,35 % | 32,0 |
+| EURDKK | EUR/DKK | 2026-12-16 ⏳ en séance | 7,48 | DKK | 0,01 % | — | 0,01 % | 69,5 |
+| EURGBP | EUR/GBP | 2026-12-16 ⏳ en séance | 0,84 | GBP | 0,23 % | — | 0,47 % | 56,9 |
+| BRENT | Pétrole Brent ($) | 2026-12-15 | 81,79 | USD | -3,53 % | — | -14,66 % | 27,4 |
+| OR | Or ($/once) | 2026-12-15 | 3 719,50 | USD | 0,81 % | — | -4,29 % | 44,0 |
+| BLE | Blé CBOT (cents/boisseau) | 2026-12-15 | 562,75 | USX | 6,43 % | — | -5,14 % | 46,4 |
+| MAIS | Maïs CBOT (cents/boisseau) | 2026-12-15 | 444,25 | USX | 4,47 % | — | -0,28 % | 50,8 |
+| BTC | Bitcoin (€) | 2026-12-16 ⏳ en séance | 41 298,52 | EUR | -2,91 % | — | -29,96 % | 28,6 |
+| ETH | Ethereum (€) | 2026-12-16 ⏳ en séance | 1 287,38 | EUR | -0,03 % | — | -22,17 % | 32,1 |
