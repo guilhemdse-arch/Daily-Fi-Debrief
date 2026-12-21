@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:48:15.404265",
+  "generated_at": "2026-12-21T23:15:04.786785",
   "tickers": {
     "MSFT": {
       "name": "Microsoft",
@@ -1823,6 +1823,21 @@
           "pe_ratio": 23.638048,
           "roe_pct": 34.221000000000004,
           "target_mean_price": 634.695,
+          "analyst_count": 54
+        },
+        {
+          "date": "2026-12-21",
+          "close": 458.760009765625,
+          "currency": "USD",
+          "day_change_pct": 1.461907764761339,
+          "score": 50,
+          "signal": "🔴 Vendre",
+          "flags": [
+            "Valorisation élevée"
+          ],
+          "pe_ratio": 23.943634,
+          "roe_pct": 34.221000000000004,
+          "target_mean_price": 634.13947,
           "analyst_count": 54
         }
       ]
@@ -3651,6 +3666,22 @@
           "roe_pct": 65.636003,
           "target_mean_price": 1969.1224,
           "analyst_count": 16
+        },
+        {
+          "date": "2026-12-21",
+          "close": 1408.56005859375,
+          "currency": "USD",
+          "day_change_pct": -1.8035034228584805,
+          "score": 50,
+          "signal": "🔴 Vendre",
+          "flags": [
+            "Sous-performance vs marché",
+            "Valorisation élevée"
+          ],
+          "pe_ratio": 34.762093,
+          "roe_pct": 65.636003,
+          "target_mean_price": 1966.9584,
+          "analyst_count": 16
         }
       ]
     },
@@ -5465,6 +5496,21 @@
           "roe_pct": 18.178,
           "target_mean_price": 283.75,
           "analyst_count": 12
+        },
+        {
+          "date": "2026-12-21",
+          "close": 201.14999389648438,
+          "currency": "USD",
+          "day_change_pct": 0.6655922948234357,
+          "score": 47,
+          "signal": "🔴 Vendre",
+          "flags": [
+            "Valorisation élevée"
+          ],
+          "pe_ratio": 25.049814,
+          "roe_pct": 18.178,
+          "target_mean_price": 283.75,
+          "analyst_count": 12
         }
       ]
     },
@@ -7028,6 +7074,19 @@
           "close": 61.79999923706055,
           "currency": "EUR",
           "day_change_pct": 1.0134013219877578,
+          "score": null,
+          "signal": "Données insuffisantes",
+          "flags": [],
+          "pe_ratio": null,
+          "roe_pct": null,
+          "target_mean_price": null,
+          "analyst_count": null
+        },
+        {
+          "date": "2026-12-21",
+          "close": 61.18000030517578,
+          "currency": "EUR",
+          "day_change_pct": 1.7123836295394421,
           "score": null,
           "signal": "Données insuffisantes",
           "flags": [],
@@ -8605,6 +8664,19 @@
           "roe_pct": null,
           "target_mean_price": null,
           "analyst_count": null
+        },
+        {
+          "date": "2026-12-21",
+          "close": 127.70500183105469,
+          "currency": "EUR",
+          "day_change_pct": 2.950545137760869,
+          "score": null,
+          "signal": "Données insuffisantes",
+          "flags": [],
+          "pe_ratio": null,
+          "roe_pct": null,
+          "target_mean_price": null,
+          "analyst_count": null
         }
       ]
     },
@@ -10168,6 +10240,19 @@
           "close": 33.724998474121094,
           "currency": "EUR",
           "day_change_pct": -0.14804751887131498,
+          "score": null,
+          "signal": "Données insuffisantes",
+          "flags": [],
+          "pe_ratio": null,
+          "roe_pct": null,
+          "target_mean_price": null,
+          "analyst_count": null
+        },
+        {
+          "date": "2026-12-21",
+          "close": 33.775001525878906,
+          "currency": "EUR",
+          "day_change_pct": 3.811285336660079,
           "score": null,
           "signal": "Données insuffisantes",
           "flags": [],
@@ -13142,6 +13227,19 @@
           "roe_pct": 12.537999999999998,
           "target_mean_price": 128.9,
           "analyst_count": 4
+        },
+        {
+          "date": "2026-12-21",
+          "close": 103.80000305175781,
+          "currency": "EUR",
+          "day_change_pct": 0.7767019919978763,
+          "score": 69,
+          "signal": "🟢 Conserver / Renforcer",
+          "flags": [],
+          "pe_ratio": 11.231101,
+          "roe_pct": 12.537999999999998,
+          "target_mean_price": 128.9,
+          "analyst_count": 4
         }
       ]
     },
@@ -14619,6 +14717,19 @@
         },
         {
           "date": "2026-12-18",
+          "close": 36.220001220703125,
+          "currency": "EUR",
+          "day_change_pct": -3.2068332628569167,
+          "score": null,
+          "signal": "Données insuffisantes",
+          "flags": [],
+          "pe_ratio": null,
+          "roe_pct": null,
+          "target_mean_price": null,
+          "analyst_count": null
+        },
+        {
+          "date": "2026-12-21",
           "close": 36.220001220703125,
           "currency": "EUR",
           "day_change_pct": -3.2068332628569167,
@@ -16240,6 +16351,21 @@
           "roe_pct": 32.263999999999996,
           "target_mean_price": 841.3071,
           "analyst_count": 59
+        },
+        {
+          "date": "2026-12-21",
+          "close": 722.489990234375,
+          "currency": "USD",
+          "day_change_pct": 1.4077938343751297,
+          "score": 45,
+          "signal": "🔴 Vendre",
+          "flags": [
+            "Valorisation élevée"
+          ],
+          "pe_ratio": 24.649948,
+          "roe_pct": 32.263999999999996,
+          "target_mean_price": 841.3071,
+          "analyst_count": 59
         }
       ]
     },
@@ -16413,6 +16539,19 @@
           "pe_ratio": 13.029966,
           "roe_pct": 16.318001,
           "target_mean_price": 138.42857,
+          "analyst_count": 21
+        },
+        {
+          "date": "2026-12-21",
+          "close": 117.4000015258789,
+          "currency": "EUR",
+          "day_change_pct": 0.6861089727504327,
+          "score": 48,
+          "signal": "🟢 Conserver",
+          "flags": [],
+          "pe_ratio": 12.458655,
+          "roe_pct": 16.318001,
+          "target_mean_price": 138.0,
           "analyst_count": 21
         }
       ]
@@ -16615,6 +16754,21 @@
           "roe_pct": 44.285999999999994,
           "target_mean_price": 388.625,
           "analyst_count": 16
+        },
+        {
+          "date": "2026-12-21",
+          "close": 285.8699951171875,
+          "currency": "USD",
+          "day_change_pct": 2.6057966861682993,
+          "score": 62,
+          "signal": "🟠 Surveiller",
+          "flags": [
+            "Sous-performance vs marché"
+          ],
+          "pe_ratio": 14.750774,
+          "roe_pct": 44.285999999999994,
+          "target_mean_price": 389.2,
+          "analyst_count": 15
         }
       ]
     },
@@ -16819,6 +16973,21 @@
           "roe_pct": 117.364,
           "target_mean_price": 232.0731,
           "analyst_count": 58
+        },
+        {
+          "date": "2026-12-21",
+          "close": 141.44000244140625,
+          "currency": "USD",
+          "day_change_pct": 0.1557861625842221,
+          "score": 62,
+          "signal": "🟠 Surveiller",
+          "flags": [
+            "Sous-performance vs marché"
+          ],
+          "pe_ratio": 14.825996,
+          "roe_pct": 117.364,
+          "target_mean_price": 231.21103,
+          "analyst_count": 58
         }
       ]
     },
@@ -16986,6 +17155,19 @@
           "close": 738.5999755859375,
           "currency": "EUR",
           "day_change_pct": 2.188763613799934,
+          "score": null,
+          "signal": "Données insuffisantes",
+          "flags": [],
+          "pe_ratio": null,
+          "roe_pct": null,
+          "target_mean_price": null,
+          "analyst_count": null
+        },
+        {
+          "date": "2026-12-21",
+          "close": 722.780029296875,
+          "currency": "EUR",
+          "day_change_pct": 3.3842594039556215,
           "score": null,
           "signal": "Données insuffisantes",
           "flags": [],
