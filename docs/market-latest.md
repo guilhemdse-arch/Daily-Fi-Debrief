@@ -1,4 +1,4 @@
-# Marchés — instantané du 2026-12-25 13:08 (heure de Paris)
+# Marchés — instantané du 2026-12-25 22:37 (heure de Paris)
 
 | Clé | Nom | Date | Clôture | Devise | Var. jour | En € | Perf 1 m | RSI 14 |
 |---|---|---|---:|---|---:|---:|---:|---:|
@@ -18,7 +18,7 @@
 | EUN2 | iShares Core Euro Stoxx 50 (cap.) | 2026-12-23 | 63,62 | EUR | 1,00 % | 63,62 | 2,61 % | 56,4 |
 | PAEEM | Amundi PEA Émergents | 2026-12-24 | 33,63 | EUR | 0,84 % | 33,63 | 5,41 % | 51,3 |
 | CAC40 | CAC 40 | 2026-12-24 | 8 382,20 | EUR | 0,32 % | — | 4,25 % | 60,9 |
-| EUROSTOXX50 | Euro Stoxx 50 | 2026-12-24 | 6 257,19 |  | 0,25 % | — | 4,22 % | 58,5 |
+| EUROSTOXX50 | Euro Stoxx 50 | 2026-12-24 | 6 257,19 | EUR | 0,25 % | — | 4,22 % | 58,5 |
 | DAX | DAX | 2026-12-23 | 26 305,62 | EUR | 1,41 % | — | 3,82 % | 60,5 |
 | SP500 | S&P 500 | 2026-12-24 | 7 430,93 | USD | 0,71 % | — | 3,19 % | 57,1 |
 | NASDAQ | Nasdaq Composite | 2026-12-24 | 25 187,15 | USD | 0,63 % | — | 6,12 % | 57,7 |
@@ -34,5 +34,5 @@
 | OR | Or ($/once) | 2026-12-24 | 3 646,70 | USD | 0,78 % | — | 2,38 % | 42,9 |
 | BLE | Blé CBOT (cents/boisseau) | 2026-12-24 | 550,25 | USX | -0,54 % | — | -3,42 % | 43,7 |
 | MAIS | Maïs CBOT (cents/boisseau) | 2026-12-24 | 445,75 | USX | -0,28 % | — | 2,71 % | 51,9 |
-| BTC | Bitcoin (€) | 2026-12-25 ⏳ en séance | 47 091,77 | EUR | 2,54 % | — | -14,44 % | 51,6 |
-| ETH | Ethereum (€) | 2026-12-25 ⏳ en séance | 1 507,95 | EUR | 3,53 % | — | -2,16 % | 56,6 |
+| BTC | Bitcoin (€) | 2026-12-25 ⏳ en séance | 46 601,36 | EUR | 1,47 % | — | -15,33 % | 50,4 |
+| ETH | Ethereum (€) | 2026-12-25 ⏳ en séance | 1 483,58 | EUR | 1,86 % | — | -3,74 % | 54,6 |
